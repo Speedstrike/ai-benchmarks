@@ -1,0 +1,49 @@
+{
+  "machine": "<machine>",
+  "os": "<os>",
+  "cpu_count": "<cpu_count>",
+  "ram_gb": "<ram_gb>",
+  "model": "<model>",
+  "easy": [
+    {
+      "trial_id": 1,
+      "prompt_preview": "<string>",
+      "tokens_out": "<int>",
+      "wall_duration_s": "<float>",
+      "ollama_duration_s": "<float>",
+      "avg_power_w": "<float>",
+      "joules_total": "<float>",
+      "joules_per_token": "<float>",
+      "timestamp": "<ISO 8601 string>"
+    },
+    // ... trials 2–250
+  ],
+  "medium": [
+    {
+      "trial_id": 251,
+      "prompt_preview": "<string>",
+      "tokens_out": "<int>",
+      "wall_duration_s": "<float>",
+      "ollama_duration_s": "<float>",
+      "avg_power_w": "<float>",
+      "joules_total": "<float>",
+      "joules_per_token": "<float>",
+      "timestamp": "<ISO 8601 string>"
+    },
+    // ... trials 252–750
+  ],
+  "hard": [
+    {
+      "trial_id": 751,
+      "prompt_preview": "<string>",
+      "tokens_out": "<int>",
+      "wall_duration_s": "<float>",
+      "ollama_duration_s": "<float>",
+      "avg_power_w": "<float>",
+      "joules_total": "<float>",
+      "joules_per_token": "<float>",
+      "timestamp": "<ISO 8601 string>"
+    },
+    // ... trials 752–1000
+  ]
+}
